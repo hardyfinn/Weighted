@@ -35,6 +35,7 @@ jobs:
         with:
           name: Weighted-mac-arm64
           path: dist/*.vcvplugin
+          retention-days: 2
       - name: Publish to the "latest" release
         if: github.ref == 'refs/heads/main'
         env:
